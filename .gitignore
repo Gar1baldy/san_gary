@@ -1,0 +1,13 @@
+# Ignorar archivo de configuración sensible
+includes/config.php
+
+# Archivos de base de datos
+*.sqlite
+*.db
+
+# Archivos temporales y de caché
+*.log
+tmp/
+cache/
+
+# Archivos del entorno de desarrollo
